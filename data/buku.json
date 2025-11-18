@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "judul": "Laskar Pelangi",
+    "penulis": "Andrea Hirata",
+    "kategori": "Fiksi",
+    "stok": 5,
+    "cover_image": "/images/covers/buku-1.jpg"
+  },
+  {
+    "id": 2,
+    "judul": "Atomic Habits",
+    "penulis": "James Clear",
+    "kategori": "Pengembangan Diri",
+    "stok": 12,
+    "cover_image": "/images/covers/buku-2.jpg"
+  },
+  {
+    "id": 3,
+    "judul": "A Brief History of Time",
+    "penulis": "Stephen Hawking",
+    "kategori": "Sains",
+    "stok": 8,
+    "cover_image": "/images/covers/buku-3.jpg"
+  },
+  {
+    "id": 4,
+    "judul": "Filosofi Teras",
+    "penulis": "Henry Manampiring",
+    "kategori": "Pengembangan Diri",
+    "stok": 15,
+    "cover_image": "/images/covers/buku-4.jpg"
+  },
+  {
+    "id": 5,
+    "judul": "Bumi Manusia",
+    "penulis": "Pramoedya Ananta Toer",
+    "kategori": "Fiksi",
+    "stok": 3,
+    "cover_image": "/images/covers/buku-5.jpg"
+  },
+  {
+    "id": 6,
+    "judul": "Sapiens: Riwayat Singkat Umat Manusia",
+    "penulis": "Yuval Noah Harari",
+    "kategori": "Sejarah",
+    "stok": 7,
+    "cover_image": "/images/covers/buku-6.jpg"
+  },
+  {
+    "id": 7,
+    "judul": "Matematika Dasar",
+    "penulis": "Tim Pengajar Matematika",
+    "kategori": "Pendidikan",
+    "stok": 10,
+    "cover_image": "/images/covers/buku-7.jpg"
+  },
+  {
+    "id": 8,
+    "judul": "Kosmos",
+    "penulis": "Carl Sagan",
+    "kategori": "Sains",
+    "stok": 6,
+    "cover_image": "/images/covers/buku-8.jpg"
+  },
+  {
+    "id": 9,
+    "judul": "Negeri 5 Menara",
+    "penulis": "Ahmad Fuadi",
+    "kategori": "Fiksi",
+    "stok": 9,
+    "cover_image": "/images/covers/buku-9.jpg"
+  },
+  {
+    "id": 10,
+    "judul": "Biologi SMA Kelas X",
+    "penulis": "Tim Kurikulum",
+    "kategori": "Pendidikan",
+    "stok": 20,
+    "cover_image": "/images/covers/buku-10.jpg"
+  }
+]

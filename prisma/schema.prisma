@@ -1,0 +1,51 @@
+// file: prisma/schema.prisma
+
+// Gunakan provider sqlite untuk development, postgresql untuk production
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// --- MODEL DATA PERMANEN (CRUD NYATA) ---
+
+model Anggota {
+  id        Int      @id @default(autoincrement())
+  nama      String   
+  nis       String   @unique // Nomor Induk Siswa harus unik
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relasi: Satu Anggota bisa memiliki banyak transaksi Peminjaman
+  peminjaman Peminjaman[]
+  user       User?
+}
+
+model Peminjaman {
+  id             Int       @id @default(autoincrement())
+  anggotaId      Int
+  bukuJsonId     Int       // ID buku dari API eksternal (bukan relasi DB)
+  tanggalPinjam  DateTime  @default(now())
+  tanggalKembali DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  // Relasi
+  anggota        Anggota   @relation(fields: [anggotaId], references: [id])
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  username     String   @unique
+  passwordHash String   @map("password_hash")
+  role         String   @default("STUDENT") // ADMIN atau STUDENT
+  anggotaId    Int?     @unique @map("anggota_id")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+  
+  // Relasi
+  anggota      Anggota? @relation(fields: [anggotaId], references: [id])
+}
